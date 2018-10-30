@@ -2,6 +2,8 @@
 
 blckbeats is a datapack aimed at managing music and sounds for minecraft multiplayer, custom maps and for any other minecraft ingame content. The datapack uses player/server selected resourcepacks to play up to 20 different sounds/songs.
 
+Download it [here](https://www.dropbox.com/s/rk0cy4j09oxkm46/blckbeats1.2.zip?dl=1).
+
 ## customizeable everything!
 
 blckbeats relies on getting all data it need from the clientside/player side. This makes multiplayer servers able to use this datapack as an ingame music player with player selected music, not limited server side. However, servers which Do want to force sounds on their players can use world bound resourcepacks to make the player hear something specific.
