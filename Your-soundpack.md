@@ -11,7 +11,9 @@ To convert most sound formats to .ogg you can use a program like audacity by jus
 When converting from a video format to .ogg you will have to take multiple steps to do so. Finding a video-audio converter on the internet is quite easy, take one of your choice and then convert the audio file to .ogg with audacity.
 
 # blckbeats credit/info system
-to give credit for each of the tracks you can simply go into the lang folder of the soundpack and change the names to how you want them. I recommend not adding links here since they aren't clickable/marked as such by the minecraft ingame Chat. Instead just refer to where the composer can be found.
+To give credit for each of the tracks you can simply go into the **lang folder** of the soundpack and change the names to how you want them.
+Example:   `"Track1 - Title":" ",` ==> `"Track1 - Title":"Unstoppable",`
+I recommend not adding links here since they aren't clickable/marked as such by the minecraft ingame Chat. Instead just refer to where the composer can be found.
 Reading through the lang file you probably noticed the "Time" field for each track. This is where info for the tracktime goes to make the player able to set it. The time is calculated in minecraft game ticks, meaning you will have to calculate it from the tracktime:
 (60*minutecount+secondcount)*20 = number of ticks the track lasts
 
