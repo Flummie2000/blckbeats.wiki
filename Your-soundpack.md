@@ -2,7 +2,7 @@
 When creating a soundpack for blckbeats, i advise you to use music which you own the rights of. I **don't encourage any piracy or illegal distribution** of soundfiles. Always keep in mind who you're making your sondpack for/where you want to share it. Eventhough blckbeats gives the option to give credit to the creators, many licenses don't allow using the music outside platforms like YouTube.
 
 # EZ start
-blckbeats comes with an adjustable soundpack which already has all the folder management you Need. download it [here](https://www.dropbox.com/s/8w6ta1la1palsci/blckbeats%20frame.zip?dl=1)
+blckbeats comes with an adjustable soundpack which already has all the folder management you need. Download it [here](https://www.dropbox.com/s/8w6ta1la1palsci/blckbeats%20frame.zip?dl=1).
 
 # Which format, how?
 blckbeats soundpacks are resourcepacks for minecraft which means that you will need to convert the soundfiles to the sound format minecraft uses: .ogg
