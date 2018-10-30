@@ -16,7 +16,7 @@ Example:
 soundfile lengh: 2:31
 minutecount=2
 secondcount=31
-60*2= 120
+60\*2= 120
 120+31= 151
-151*20= **3020**
+151\*20= **3020**
 ==> Time = 3020
